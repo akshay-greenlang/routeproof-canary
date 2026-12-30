@@ -1,0 +1,13 @@
+prefix,origin,before,after
+192.0.2.0/27,64496,Valid,Valid
+192.0.2.32/27,64497,Valid,Invalid
+198.51.100.0/27,64498,Valid,NotFound
+198.51.100.32/27,64499,Invalid,Valid
+2001:db8:1:8000::/49,64503,NotFound,Invalid
+2001:db8:1::/49,64502,NotFound,Valid
+2001:db8:2:8000::/49,64505,Valid,Valid
+2001:db8:2::/49,64504,NotFound,NotFound
+2001:db8:3:8000::/49,64507,NotFound,NotFound
+2001:db8:3::/49,64506,Invalid,Invalid
+203.0.113.0/27,64500,Invalid,Invalid
+203.0.113.32/27,64501,Invalid,NotFound

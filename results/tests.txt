@@ -1,0 +1,17 @@
+test_afi (test_canary.Core.test_afi) ... ok
+test_as_zero (test_canary.Core.test_as_zero) ... ok
+test_bad_length (test_canary.Core.test_bad_length) ... ok
+test_deduplicate (test_canary.Core.test_deduplicate) ... ok
+test_equivalent (test_canary.Core.test_equivalent) ... ok
+test_evidence (test_canary.Core.test_evidence) ... ok
+test_ipv6_maxlength (test_canary.Core.test_ipv6_maxlength) ... ok
+test_missing (test_canary.Core.test_missing) ... ok
+test_off_snapshot (test_canary.Core.test_off_snapshot) ... ok
+test_overlap_any_match (test_canary.Core.test_overlap_any_match) ... ok
+test_too_specific (test_canary.Core.test_too_specific) ... ok
+test_transitions (test_canary.Core.test_transitions) ... ok
+
+----------------------------------------------------------------------
+Ran 12 tests in 0.008s
+
+OK

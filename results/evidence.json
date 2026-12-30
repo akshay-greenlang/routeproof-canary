@@ -1,0 +1,686 @@
+{
+  "balanced": {
+    "baseline_raw_hash": "2a5beab2573a2b3f4a2c0fed8c752282586a31a5a3c6fc1dacd7042a68662352",
+    "candidate_raw_hash": "9d7290555024726a2514b8a725d4938af473adda5be7bc4622e2de18d9fadb68",
+    "changed_pairs": 6,
+    "decision": "Review",
+    "declared_context_aligned": true,
+    "matrix": [
+      [
+        2,
+        1,
+        1
+      ],
+      [
+        1,
+        2,
+        1
+      ],
+      [
+        1,
+        1,
+        2
+      ]
+    ],
+    "matrix_order": [
+      "Valid",
+      "Invalid",
+      "NotFound"
+    ],
+    "route_hash": "5a04f4b8d0f140ef0d5d1d4f2f506c048d87e897b96a807a9c5d39b3ebdada75",
+    "rows": [
+      {
+        "after": "Valid",
+        "before": "Valid",
+        "covering_after": [
+          [
+            "192.0.2.0/27",
+            27,
+            64496
+          ]
+        ],
+        "covering_before": [
+          [
+            "192.0.2.0/27",
+            27,
+            64496
+          ]
+        ],
+        "origin": 64496,
+        "prefix": "192.0.2.0/27"
+      },
+      {
+        "after": "Invalid",
+        "before": "Valid",
+        "covering_after": [
+          [
+            "192.0.2.32/27",
+            27,
+            64511
+          ]
+        ],
+        "covering_before": [
+          [
+            "192.0.2.32/27",
+            27,
+            64497
+          ]
+        ],
+        "origin": 64497,
+        "prefix": "192.0.2.32/27"
+      },
+      {
+        "after": "NotFound",
+        "before": "Valid",
+        "covering_after": [],
+        "covering_before": [
+          [
+            "198.51.100.0/27",
+            27,
+            64498
+          ]
+        ],
+        "origin": 64498,
+        "prefix": "198.51.100.0/27"
+      },
+      {
+        "after": "Valid",
+        "before": "Invalid",
+        "covering_after": [
+          [
+            "198.51.100.32/27",
+            27,
+            64499
+          ]
+        ],
+        "covering_before": [
+          [
+            "198.51.100.32/27",
+            27,
+            64511
+          ]
+        ],
+        "origin": 64499,
+        "prefix": "198.51.100.32/27"
+      },
+      {
+        "after": "Invalid",
+        "before": "NotFound",
+        "covering_after": [
+          [
+            "2001:db8:1:8000::/49",
+            49,
+            64511
+          ]
+        ],
+        "covering_before": [],
+        "origin": 64503,
+        "prefix": "2001:db8:1:8000::/49"
+      },
+      {
+        "after": "Valid",
+        "before": "NotFound",
+        "covering_after": [
+          [
+            "2001:db8:1::/49",
+            49,
+            64502
+          ]
+        ],
+        "covering_before": [],
+        "origin": 64502,
+        "prefix": "2001:db8:1::/49"
+      },
+      {
+        "after": "Valid",
+        "before": "Valid",
+        "covering_after": [
+          [
+            "2001:db8:2:8000::/49",
+            49,
+            64505
+          ]
+        ],
+        "covering_before": [
+          [
+            "2001:db8:2:8000::/49",
+            49,
+            64505
+          ]
+        ],
+        "origin": 64505,
+        "prefix": "2001:db8:2:8000::/49"
+      },
+      {
+        "after": "NotFound",
+        "before": "NotFound",
+        "covering_after": [],
+        "covering_before": [],
+        "origin": 64504,
+        "prefix": "2001:db8:2::/49"
+      },
+      {
+        "after": "NotFound",
+        "before": "NotFound",
+        "covering_after": [],
+        "covering_before": [],
+        "origin": 64507,
+        "prefix": "2001:db8:3:8000::/49"
+      },
+      {
+        "after": "Invalid",
+        "before": "Invalid",
+        "covering_after": [
+          [
+            "2001:db8:3::/49",
+            49,
+            64511
+          ]
+        ],
+        "covering_before": [
+          [
+            "2001:db8:3::/49",
+            49,
+            64511
+          ]
+        ],
+        "origin": 64506,
+        "prefix": "2001:db8:3::/49"
+      },
+      {
+        "after": "Invalid",
+        "before": "Invalid",
+        "covering_after": [
+          [
+            "203.0.113.0/27",
+            27,
+            64511
+          ]
+        ],
+        "covering_before": [
+          [
+            "203.0.113.0/27",
+            27,
+            64511
+          ]
+        ],
+        "origin": 64500,
+        "prefix": "203.0.113.0/27"
+      },
+      {
+        "after": "NotFound",
+        "before": "Invalid",
+        "covering_after": [],
+        "covering_before": [
+          [
+            "203.0.113.32/27",
+            27,
+            64511
+          ]
+        ],
+        "origin": 64501,
+        "prefix": "203.0.113.32/27"
+      }
+    ],
+    "vrp_set_changed": true
+  },
+  "equivalent": {
+    "baseline_raw_hash": "2a5beab2573a2b3f4a2c0fed8c752282586a31a5a3c6fc1dacd7042a68662352",
+    "candidate_raw_hash": "155ed02cb3b0951fca15626237c0532a3b9bbe7d12b35c151250087a92f96d01",
+    "changed_pairs": 0,
+    "decision": "No change",
+    "declared_context_aligned": true,
+    "matrix": [
+      [
+        4,
+        0,
+        0
+      ],
+      [
+        0,
+        4,
+        0
+      ],
+      [
+        0,
+        0,
+        4
+      ]
+    ],
+    "matrix_order": [
+      "Valid",
+      "Invalid",
+      "NotFound"
+    ],
+    "route_hash": "5a04f4b8d0f140ef0d5d1d4f2f506c048d87e897b96a807a9c5d39b3ebdada75",
+    "rows": [
+      {
+        "after": "Valid",
+        "before": "Valid",
+        "covering_after": [
+          [
+            "192.0.2.0/27",
+            27,
+            64496
+          ]
+        ],
+        "covering_before": [
+          [
+            "192.0.2.0/27",
+            27,
+            64496
+          ]
+        ],
+        "origin": 64496,
+        "prefix": "192.0.2.0/27"
+      },
+      {
+        "after": "Valid",
+        "before": "Valid",
+        "covering_after": [
+          [
+            "192.0.2.32/27",
+            27,
+            64497
+          ]
+        ],
+        "covering_before": [
+          [
+            "192.0.2.32/27",
+            27,
+            64497
+          ]
+        ],
+        "origin": 64497,
+        "prefix": "192.0.2.32/27"
+      },
+      {
+        "after": "Valid",
+        "before": "Valid",
+        "covering_after": [
+          [
+            "198.51.100.0/27",
+            27,
+            64498
+          ]
+        ],
+        "covering_before": [
+          [
+            "198.51.100.0/27",
+            27,
+            64498
+          ]
+        ],
+        "origin": 64498,
+        "prefix": "198.51.100.0/27"
+      },
+      {
+        "after": "Invalid",
+        "before": "Invalid",
+        "covering_after": [
+          [
+            "198.51.100.32/27",
+            27,
+            64511
+          ]
+        ],
+        "covering_before": [
+          [
+            "198.51.100.32/27",
+            27,
+            64511
+          ]
+        ],
+        "origin": 64499,
+        "prefix": "198.51.100.32/27"
+      },
+      {
+        "after": "NotFound",
+        "before": "NotFound",
+        "covering_after": [],
+        "covering_before": [],
+        "origin": 64503,
+        "prefix": "2001:db8:1:8000::/49"
+      },
+      {
+        "after": "NotFound",
+        "before": "NotFound",
+        "covering_after": [],
+        "covering_before": [],
+        "origin": 64502,
+        "prefix": "2001:db8:1::/49"
+      },
+      {
+        "after": "Valid",
+        "before": "Valid",
+        "covering_after": [
+          [
+            "2001:db8:2:8000::/49",
+            49,
+            64505
+          ]
+        ],
+        "covering_before": [
+          [
+            "2001:db8:2:8000::/49",
+            49,
+            64505
+          ]
+        ],
+        "origin": 64505,
+        "prefix": "2001:db8:2:8000::/49"
+      },
+      {
+        "after": "NotFound",
+        "before": "NotFound",
+        "covering_after": [],
+        "covering_before": [],
+        "origin": 64504,
+        "prefix": "2001:db8:2::/49"
+      },
+      {
+        "after": "NotFound",
+        "before": "NotFound",
+        "covering_after": [],
+        "covering_before": [],
+        "origin": 64507,
+        "prefix": "2001:db8:3:8000::/49"
+      },
+      {
+        "after": "Invalid",
+        "before": "Invalid",
+        "covering_after": [
+          [
+            "2001:db8:3::/49",
+            49,
+            64511
+          ]
+        ],
+        "covering_before": [
+          [
+            "2001:db8:3::/49",
+            49,
+            64511
+          ]
+        ],
+        "origin": 64506,
+        "prefix": "2001:db8:3::/49"
+      },
+      {
+        "after": "Invalid",
+        "before": "Invalid",
+        "covering_after": [
+          [
+            "203.0.113.0/27",
+            27,
+            64511
+          ]
+        ],
+        "covering_before": [
+          [
+            "203.0.113.0/27",
+            27,
+            64511
+          ]
+        ],
+        "origin": 64500,
+        "prefix": "203.0.113.0/27"
+      },
+      {
+        "after": "Invalid",
+        "before": "Invalid",
+        "covering_after": [
+          [
+            "203.0.113.32/27",
+            27,
+            64511
+          ]
+        ],
+        "covering_before": [
+          [
+            "203.0.113.32/27",
+            27,
+            64511
+          ]
+        ],
+        "origin": 64501,
+        "prefix": "203.0.113.32/27"
+      }
+    ],
+    "vrp_set_changed": false
+  },
+  "off_snapshot": {
+    "baseline_raw_hash": "2a5beab2573a2b3f4a2c0fed8c752282586a31a5a3c6fc1dacd7042a68662352",
+    "candidate_raw_hash": "f4af5250daf1a4dd793991aa157c1304d5eee9897780cf15a10f722ab649696a",
+    "changed_pairs": 0,
+    "decision": "No change",
+    "declared_context_aligned": true,
+    "matrix": [
+      [
+        4,
+        0,
+        0
+      ],
+      [
+        0,
+        4,
+        0
+      ],
+      [
+        0,
+        0,
+        4
+      ]
+    ],
+    "matrix_order": [
+      "Valid",
+      "Invalid",
+      "NotFound"
+    ],
+    "route_hash": "5a04f4b8d0f140ef0d5d1d4f2f506c048d87e897b96a807a9c5d39b3ebdada75",
+    "rows": [
+      {
+        "after": "Valid",
+        "before": "Valid",
+        "covering_after": [
+          [
+            "192.0.2.0/27",
+            27,
+            64496
+          ]
+        ],
+        "covering_before": [
+          [
+            "192.0.2.0/27",
+            27,
+            64496
+          ]
+        ],
+        "origin": 64496,
+        "prefix": "192.0.2.0/27"
+      },
+      {
+        "after": "Valid",
+        "before": "Valid",
+        "covering_after": [
+          [
+            "192.0.2.32/27",
+            27,
+            64497
+          ]
+        ],
+        "covering_before": [
+          [
+            "192.0.2.32/27",
+            27,
+            64497
+          ]
+        ],
+        "origin": 64497,
+        "prefix": "192.0.2.32/27"
+      },
+      {
+        "after": "Valid",
+        "before": "Valid",
+        "covering_after": [
+          [
+            "198.51.100.0/27",
+            27,
+            64498
+          ]
+        ],
+        "covering_before": [
+          [
+            "198.51.100.0/27",
+            27,
+            64498
+          ]
+        ],
+        "origin": 64498,
+        "prefix": "198.51.100.0/27"
+      },
+      {
+        "after": "Invalid",
+        "before": "Invalid",
+        "covering_after": [
+          [
+            "198.51.100.32/27",
+            27,
+            64511
+          ]
+        ],
+        "covering_before": [
+          [
+            "198.51.100.32/27",
+            27,
+            64511
+          ]
+        ],
+        "origin": 64499,
+        "prefix": "198.51.100.32/27"
+      },
+      {
+        "after": "NotFound",
+        "before": "NotFound",
+        "covering_after": [],
+        "covering_before": [],
+        "origin": 64503,
+        "prefix": "2001:db8:1:8000::/49"
+      },
+      {
+        "after": "NotFound",
+        "before": "NotFound",
+        "covering_after": [],
+        "covering_before": [],
+        "origin": 64502,
+        "prefix": "2001:db8:1::/49"
+      },
+      {
+        "after": "Valid",
+        "before": "Valid",
+        "covering_after": [
+          [
+            "2001:db8:2:8000::/49",
+            49,
+            64505
+          ]
+        ],
+        "covering_before": [
+          [
+            "2001:db8:2:8000::/49",
+            49,
+            64505
+          ]
+        ],
+        "origin": 64505,
+        "prefix": "2001:db8:2:8000::/49"
+      },
+      {
+        "after": "NotFound",
+        "before": "NotFound",
+        "covering_after": [],
+        "covering_before": [],
+        "origin": 64504,
+        "prefix": "2001:db8:2::/49"
+      },
+      {
+        "after": "NotFound",
+        "before": "NotFound",
+        "covering_after": [],
+        "covering_before": [],
+        "origin": 64507,
+        "prefix": "2001:db8:3:8000::/49"
+      },
+      {
+        "after": "Invalid",
+        "before": "Invalid",
+        "covering_after": [
+          [
+            "2001:db8:3::/49",
+            49,
+            64511
+          ]
+        ],
+        "covering_before": [
+          [
+            "2001:db8:3::/49",
+            49,
+            64511
+          ]
+        ],
+        "origin": 64506,
+        "prefix": "2001:db8:3::/49"
+      },
+      {
+        "after": "Invalid",
+        "before": "Invalid",
+        "covering_after": [
+          [
+            "203.0.113.0/27",
+            27,
+            64511
+          ]
+        ],
+        "covering_before": [
+          [
+            "203.0.113.0/27",
+            27,
+            64511
+          ]
+        ],
+        "origin": 64500,
+        "prefix": "203.0.113.0/27"
+      },
+      {
+        "after": "Invalid",
+        "before": "Invalid",
+        "covering_after": [
+          [
+            "203.0.113.32/27",
+            27,
+            64511
+          ]
+        ],
+        "covering_before": [
+          [
+            "203.0.113.32/27",
+            27,
+            64511
+          ]
+        ],
+        "origin": 64501,
+        "prefix": "203.0.113.32/27"
+      }
+    ],
+    "vrp_set_changed": true
+  },
+  "unmatched_context": {
+    "baseline_raw_hash": "2a5beab2573a2b3f4a2c0fed8c752282586a31a5a3c6fc1dacd7042a68662352",
+    "candidate_raw_hash": "9d7290555024726a2514b8a725d4938af473adda5be7bc4622e2de18d9fadb68",
+    "decision": "Indeterminate",
+    "declared_context_aligned": false,
+    "reason": "Unmatched context",
+    "route_hash": "5a04f4b8d0f140ef0d5d1d4f2f506c048d87e897b96a807a9c5d39b3ebdada75",
+    "rows": []
+  }
+}
